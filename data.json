@@ -55,7 +55,7 @@
         "model": "320i",
         "ucret": 2700,
         "durum": "Kirada",
-        "kiralayan": "Kemal Aydın",
+        "kiralayan": "Örnek Müşteri 16",
         "baslangic_tarihi": "20-12-2025",
         "bitis_tarihi": "24-12-2025"
     },
@@ -75,7 +75,7 @@
         "model": "520i",
         "ucret": 5200,
         "durum": "Kirada",
-        "kiralayan": "Ayşe Korkmaz",
+        "kiralayan": "Örnek Müşteri 11",
         "baslangic_tarihi": "18-12-2025",
         "bitis_tarihi": "22-12-2025"
     },
@@ -145,7 +145,7 @@
         "model": "Tiggo 7",
         "ucret": 1400,
         "durum": "Kirada",
-        "kiralayan": "Volkan Öz",
+        "kiralayan": "Örnek Müşteri 4",
         "baslangic_tarihi": "19-12-2025",
         "bitis_tarihi": "23-12-2025"
     },
@@ -215,7 +215,7 @@
         "model": "Logan",
         "ucret": 900,
         "durum": "Kirada",
-        "kiralayan": "Ezgi Kurtuluş",
+        "kiralayan": "Örnek Müşteri 12",
         "baslangic_tarihi": "20-12-2025",
         "bitis_tarihi": "25-12-2025"
     },
@@ -225,7 +225,7 @@
         "model": "Sandero",
         "ucret": 760,
         "durum": "Kirada",
-        "kiralayan": "Fatih Demir",
+        "kiralayan": "Örnek Müşteri 15",
         "baslangic_tarihi": "16-12-2025",
         "bitis_tarihi": "20-12-2025"
     },
@@ -265,7 +265,7 @@
         "model": "Panda",
         "ucret": 700,
         "durum": "Kirada",
-        "kiralayan": "Selim Kılıç",
+        "kiralayan": "Örnek Müşteri 7",
         "baslangic_tarihi": "19-12-2025",
         "bitis_tarihi": "23-12-2025"
     },
@@ -295,7 +295,7 @@
         "model": "Fiesta",
         "ucret": 7000,
         "durum": "Kirada",
-        "kiralayan": "Nesrin Güler",
+        "kiralayan": "Örnek Müşteri 3",
         "baslangic_tarihi": "21-12-2025",
         "bitis_tarihi": "24-12-2025"
     },
@@ -325,7 +325,7 @@
         "model": "Focus",
         "ucret": 1800,
         "durum": "Kirada",
-        "kiralayan": "Rabiya Ünlü",
+        "kiralayan": "Örnek Müşteri 1",
         "baslangic_tarihi": "20-12-2025",
         "bitis_tarihi": "27-12-2025"
     },
@@ -385,7 +385,7 @@
         "model": "Bayon",
         "ucret": 980,
         "durum": "Kirada",
-        "kiralayan": "zehra yıldız",
+        "kiralayan": "Örnek Müşteri 18",
         "baslangic_tarihi": "22-12-2025",
         "bitis_tarihi": "25-12-2025"
     },
@@ -425,7 +425,7 @@
         "model": "Captur",
         "ucret": 1500,
         "durum": "Kirada",
-        "kiralayan": "ilayda kuru",
+        "kiralayan": "Örnek Müşteri 20",
         "baslangic_tarihi": "22-12-2025",
         "bitis_tarihi": "27-12-2025"
     },
@@ -455,7 +455,7 @@
         "model": "Megane",
         "ucret": 1050,
         "durum": "Kirada",
-        "kiralayan": "deniz ince",
+        "kiralayan": "Örnek Müşteri 19",
         "baslangic_tarihi": "22-12-2025",
         "bitis_tarihi": "31-12-2025"
     },

@@ -10,14 +10,14 @@ import os
 # Mevcut dizini bul
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-# Bir üst klasöre çık ve veritabani klasörüne gir
-# /AracKiralamaProjesi/veritabani/data.json
+# Veri dosyaları kodla aynı klasörde
+# data.json ve gecmis.json
 VERI_DOSYASI = os.path.normpath(
-    os.path.join(BASE_DIR, "..", "veritabani", "data.json")
+    os.path.join(BASE_DIR, "data.json")
 )
 
 GECMIS_DOSYASI = os.path.normpath(
-    os.path.join(BASE_DIR, "..", "veritabani", "gecmis.json")
+    os.path.join(BASE_DIR, "gecmis.json")
 )
 
 #RENKLER
